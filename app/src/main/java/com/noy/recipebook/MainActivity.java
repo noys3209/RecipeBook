@@ -87,25 +87,16 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        // לחיצה על כל אחת מהקטגוריות
-        View.OnClickListener categoryClickListener = new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Button clickedButton = (Button) v;
-                String selectedCategory = clickedButton.getText().toString();
-                Toast.makeText(MainActivity.this, "נבחרה קטגוריה: " + selectedCategory, Toast.LENGTH_SHORT).show();
-            }
-        };
-
-        btnAllRecipes.setOnClickListener(categoryClickListener);
-        btnCatBreakfast.setOnClickListener(categoryClickListener);
-        btnCatLunch.setOnClickListener(categoryClickListener);
-        btnCatDinner.setOnClickListener(categoryClickListener);
-        btnCatBaking.setOnClickListener(categoryClickListener);
-        btnCatDesserts.setOnClickListener(categoryClickListener);
-        btnTagVegetarian.setOnClickListener(categoryClickListener);
-        btnTagVegan.setOnClickListener(categoryClickListener);
-        btnTagGlutenFree.setOnClickListener(categoryClickListener);
+        // תוספת משלב 4: חיבור כפתורי הקטגוריות והתגיות לפתיחת RecipeListActivity
+        btnAllRecipes.setOnClickListener(v -> openRecipeList("הכל"));
+        btnCatBreakfast.setOnClickListener(v -> openRecipeList("ארוחת בוקר"));
+        btnCatLunch.setOnClickListener(v -> openRecipeList("ארוחת צהריים"));
+        btnCatDinner.setOnClickListener(v -> openRecipeList("ארוחת ערב"));
+        btnCatBaking.setOnClickListener(v -> openRecipeList("אפייה"));
+        btnCatDesserts.setOnClickListener(v -> openRecipeList("קינוחים"));
+        btnTagVegetarian.setOnClickListener(v -> openRecipeList("צמחוני"));
+        btnTagVegan.setOnClickListener(v -> openRecipeList("טבעוני"));
+        btnTagGlutenFree.setOnClickListener(v -> openRecipeList("ללא גלוטן"));
     }
 
     // חלון סינון מתקדם: מאפשר בחירה מרובה (קל + מהיר) + בחירת דירוג אחד (5 עד 1) ללא התנגשות
@@ -199,5 +190,16 @@ public class MainActivity extends AppCompatActivity {
             btnOpenFilter.setText("סינון (" + activeFilters.size() + ") ☰");
             Toast.makeText(this, "סינון פעיל: " + String.join(" + ", activeFilters), Toast.LENGTH_LONG).show();
         }
+    }
+
+    // תוספת משלב 4: פתיחת מסך רשימת המתכונים עם הפרמטרים והסינונים שנבחרו
+    private void openRecipeList(String categoryName) {
+        Intent intent = new Intent(MainActivity.this, RecipeListActivity.class);
+        intent.putExtra("CURRENT_USER", currentUser);
+        intent.putExtra("CATEGORY", categoryName);
+        intent.putExtra("ONLY_EASY", isEasySelected);
+        intent.putExtra("ONLY_QUICK", isQuickSelected);
+        intent.putExtra("EXACT_STARS", selectedStars);
+        startActivity(intent);
     }
 }
