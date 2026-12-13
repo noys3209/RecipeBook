@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F3"
+    android:padding="24dp">
+
+    <!-- שם האפליקציה למעלה -->
+    <TextView
+        android:id="@+id/tvSplashTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:text="ספר המתכונים שלי"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#4E342E" />
+
+    <!-- תמונת הלוגו במרכז המסך -->
+    <ImageView
+        android:id="@+id/ivSplashLogo"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_centerInParent="true"
+        android:src="@drawable/img2"
+        android:scaleType="fitCenter" />
+
+
+</RelativeLayout>

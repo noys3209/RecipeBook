@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF9F3">
+
+    <!-- סרגל עליון עם לוגו קטן, ברכת שלום אישית וכפתור סינון -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#F3ECE1"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="14dp"
+        android:elevation="3dp">
+
+        <!-- תמונת לוגו קטנה -->
+        <ImageView
+            android:id="@+id/ivHeaderLogo"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/img2"
+            android:scaleType="fitCenter"
+            android:layout_marginEnd="12dp" />
+
+        <!-- ברכת שלום עם השם הפרטי -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvWelcomeUser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="שלום!"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#4E342E" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="מה נבשל היום?"
+                android:textSize="13sp"
+                android:textColor="#795548" />
+        </LinearLayout>
+
+        <!-- כפתור סינון בצד -->
+        <Button
+            android:id="@+id/btnOpenFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:text="סינון ☰"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:backgroundTint="#795548"
+            android:textColor="#FAF6F0" />
+
+    </LinearLayout>
+
+    <!-- תוכן המסך הנגלל -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- כפתור צפייה בכל המתכונים -->
+            <Button
+                android:id="@+id/btnAllRecipes"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="לכל המתכונים בספר 📖"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#8D6E63"
+                android:textColor="#FAF6F0"
+                android:layout_marginBottom="20dp" />
+
+            <!-- חלק א: קטגוריות לפי סוג ארוחה ואפייה -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="קטגוריות מתכונים"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#4E342E"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/btnCatBreakfast"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_weight="1"
+                    android:text="ארוחת בוקר 🥞"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#F3ECE1"
+                    android:textColor="#4E342E"
+                    android:layout_marginEnd="6dp" />
+
+                <Button
+                    android:id="@+id/btnCatLunch"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_weight="1"
+                    android:text="ארוחת צהריים 🍝"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#F3ECE1"
+                    android:textColor="#4E342E"
+                    android:layout_marginStart="6dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/btnCatDinner"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_weight="1"
+                    android:text="ארוחת ערב 🥗"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#F3ECE1"
+                    android:textColor="#4E342E"
+                    android:layout_marginEnd="6dp" />
+
+                <Button
+                    android:id="@+id/btnCatBaking"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_weight="1"
+                    android:text="אפייה 🥐"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#F3ECE1"
+                    android:textColor="#4E342E"
+                    android:layout_marginStart="6dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="22dp">
+
+                <Button
+                    android:id="@+id/btnCatDesserts"
+                    android:layout_width="match_parent"
+                    android:layout_height="68dp"
+                    android:text="קינוחים 🧁"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#F3ECE1"
+                    android:textColor="#4E342E" />
+            </LinearLayout>
+
+            <!-- חלק ב: התאמות תזונתיות (טבעוני, צמחוני, ללא גלוטן) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="סגנון ותזונה"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#4E342E"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnTagVegetarian"
+                    android:layout_width="0dp"
+                    android:layout_height="68dp"
+                    android:layout_weight="1"
+                    android:text="צמחוני 🌱"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#EFE6D8"
+                    android:textColor="#4E342E"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnTagVegan"
+                    android:layout_width="0dp"
+                    android:layout_height="68dp"
+                    android:layout_weight="1"
+                    android:text="טבעוני 🥑"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#EFE6D8"
+                    android:textColor="#4E342E"
+                    android:layout_marginHorizontal="4dp" />
+
+                <Button
+                    android:id="@+id/btnTagGlutenFree"
+                    android:layout_width="0dp"
+                    android:layout_height="68dp"
+                    android:layout_weight="1"
+                    android:text="ללא גלוטן 🌾"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#EFE6D8"
+                    android:textColor="#4E342E"
+                    android:layout_marginStart="4dp" />
+
+            </LinearLayout>
+            <!-- כפתור מעבר לדף אודות -->
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="אודות האפליקציה ℹ️"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:backgroundTint="#E5D9C5"
+                android:textColor="#5D4037"
+                android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFF9F3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- כפתור חזרה למעלה -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start">
+
+            <Button
+                android:id="@+id/btnBackFromAbout"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="חזרה →"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:backgroundTint="#EFE6D8"
+                android:textColor="#4E342E" />
+        </LinearLayout>
+
+        <!-- הלוגו של האפליקציה -->
+        <ImageView
+            android:layout_width="165dp"
+            android:layout_height="165dp"
+            android:src="@drawable/img1"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="אודות ספר המתכונים"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="גרסה 1.0 • פרויקט גמר בהנדסת תוכנה"
+            android:textSize="13sp"
+            android:textColor="#8D6E63"
+            android:layout_marginBottom="20dp" />
+
+        <!-- כרטיסיית תיאור האפליקציה -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F3ECE1"
+            android:padding="20dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="המטבח הדיגיטלי שלך 👩‍🍳"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#4E342E"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="אפליקציית 'ספר המתכונים שלי' נוצרה מתוך אהבה לבישול ולאפייה, במטרה לרכז במקום אחד מתכונים ביתיים, טעימים ונגישים לכל אחד.\n\nבאפליקציה תוכלו למצוא מתכונים מחולקים לפי סוגי ארוחות, התאמות תזונתיות (טבעוני, צמחוני וללא גלוטן), סינון חכם לפי זמן ורמת קושי, וקהילה פעילה לשיתוף תגובות ודירוגים."
+                android:textSize="15sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#5D4037" />
+        </LinearLayout>
+
+        <!-- כרטיסיית קרדיט למפתחת -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#EFE6D8"
+            android:padding="18dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="פותח ועוצב באהבה על ידי נוי 🤎"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#4E342E"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="תודה שביקרתם במטבח שלנו!"
+                android:textSize="14sp"
+                android:textColor="#795548" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
